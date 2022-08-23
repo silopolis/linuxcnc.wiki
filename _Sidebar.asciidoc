@@ -1,0 +1,19 @@
+= Table of Content
+
+== Repository
+
+=== Source
+
+=== Github
+
+== Projects
+
+=== Debian Integration
+
+=== po4a Migration
+
+== Milestones
+
+=== 2.9 Release
+
+[.small]#https://github.com/silopolis/linuxcnc/discussions/31[Page Discussion]#
