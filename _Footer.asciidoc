@@ -1,1 +1,1 @@
-Discuss this page structure and content https://github.com/silopolis/linuxcnc/discussions/29[here]
+https://github.com/silopolis/linuxcnc/discussions/29[Discuss Home]
