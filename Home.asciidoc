@@ -1,1 +1,6 @@
-Welcome to the linuxcnc wiki!
+*Welcome to the LinuxCNC Development Wiki !*
+
+This Wiki is initially aimed for developers to support project management.
+
+LinuxCNC Wiki remains located at https://wiki.linuxcnc.org/cgi-bin/wiki.pl[LinuxCNC Knowledge Base]
+
