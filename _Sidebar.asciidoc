@@ -17,4 +17,4 @@
 === 2.9 Release
 
 ---
-[.small]#https://github.com/silopolis/linuxcnc/discussions/31[Page Discussion]#
+[.small]#https://github.com/silopolis/linuxcnc/discussions/31[Discuss ToC]#
