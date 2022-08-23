@@ -14,7 +14,9 @@
 
 == Milestones
 
-=== 2.9 Release
+=== Releases
+
+https://github.com/silopolis/linuxcnc/wiki/2.9-Release[2.9 Release]
 
 ---
 [.small]#https://github.com/silopolis/linuxcnc/discussions/31[Discuss ToC]#
